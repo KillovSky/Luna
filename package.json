@@ -1,0 +1,44 @@
+{
+  "name": "luna",
+  "version": "1.0.0",
+  "build_date": "16-03-2024",
+  "build_name": "horse",
+  "private": "true",
+  "description": "O Projeto Luna é um plugin opcional em Lua para o Projeto Íris, permitindo a implementação de QUALQUER funcionalidade Lua, incluindo integração a jogos, mods e programas que também utilizem Lua. Isso elimina a necessidade de editar o código principal da Íris ou aprender Node.js (JavaScript) para editá-la e gera a possibilidade de fazer da Íris parte de muitas coisas.",
+  "main": "start.lua",
+  "scripts": {
+    "start": "lua start.lua",
+    "install": "luarocks install dkjson"
+  },
+  "author": "KillovSky",
+  "documentation": "https://github.com/KillovSky/Luna/wiki",
+  "homepage": "https://github.com/KillovSky/Luna",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KillovSky/Luna.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KillovSky/Luna/issues"
+  },
+  "social": {
+    "github": "https://github.com/KillovSky",
+    "npm": "https://npmjs.com/~killovsky",
+    "other": "https://linktr.ee/killovsky"
+  },
+  "license": "MIT",
+  "dependencies": {},
+  "funding": [
+    {
+      "type": "kofi",
+      "url": "http://ko-fi.com/killovsky"
+    },
+    {
+      "type": "others",
+      "url": "https://linktr.ee/killovsky"
+    }
+  ],
+  "devDependencies": {},
+  "directories": {
+    "src": "src"
+  }
+}

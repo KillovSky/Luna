@@ -1,0 +1,44 @@
+{
+    "cases": {
+        "place": "src/Commands/Cases",
+        "alias": [
+            "cases",
+            "evallua",
+            "luainfo"
+        ]
+    },
+    "kill": {
+        "place": "src/Functions/Kill",
+        "alias": [
+            "kill",
+            "sendmessage",
+            "sendraw",
+            "msg"
+        ]
+    },
+    "colors": {
+        "place": "src/Functions/Colors",
+        "alias": [
+            "hex",
+            "rgb",
+            "color",
+            "colors",
+            "palette"
+        ]
+    },
+    "update": {
+        "place": "src/Functions/Update",
+        "alias": [
+            "update",
+            "upgrade",
+            "version",
+            "release"
+        ]
+    },
+    "fallback": {
+        "place": "src/Functions/Fallback",
+        "alias": [
+            "fallback"
+        ]
+    }
+}
