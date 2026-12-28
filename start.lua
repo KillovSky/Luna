@@ -1,5 +1,3 @@
--- Insere a pasta src na package.path para puxar todos os módulos
-package.path = package.path .. ";./src/?.lua;./src/?/init.lua"
+package.path = "./src/?.lua;./src/?/init.lua;" .. package.path
 
--- Carrega o módulo principal
-local initialize = require("Initialize.index")
+require("app").run()

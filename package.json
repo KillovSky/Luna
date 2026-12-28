@@ -1,17 +1,17 @@
 {
   "name": "luna",
-  "version": "1.0.0",
-  "build_date": "16-03-2024",
+  "version": "2.0.0",
+  "build_date": "27-12-2026",
   "build_name": "horse",
   "private": "true",
-  "description": "O Projeto Luna é um plugin opcional em Lua para o Projeto Íris, permitindo a implementação de QUALQUER funcionalidade Lua, incluindo integração a jogos, mods e programas que também utilizem Lua. Isso elimina a necessidade de editar o código principal da Íris ou aprender Node.js (JavaScript) para editá-la e gera a possibilidade de fazer da Íris parte de muitas coisas.",
+  "description": "Plugin em Lua para a Iris 2.0: recebe mensagens por Socket.IO e usa os recursos da Iris pela API REST.",
   "main": "start.lua",
   "scripts": {
     "start": "lua start.lua",
-    "install": "luarocks install dkjson"
+    "setup": "luarocks install luasocket && luarocks install luasec && luarocks install dkjson"
   },
   "author": "KillovSky",
-  "documentation": "https://github.com/KillovSky/Luna/wiki",
+  "documentation": "https://github.com/KillovSky/Luna/tree/main/docs",
   "homepage": "https://github.com/KillovSky/Luna",
   "repository": {
     "type": "git",
@@ -39,6 +39,6 @@
   ],
   "devDependencies": {},
   "directories": {
-    "src": "src"
+    "doc": "docs"
   }
 }
